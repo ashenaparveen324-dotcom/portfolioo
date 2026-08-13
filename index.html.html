@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ashena Parveen M | Portfolio</title>
+
+<!-- Google Fonts: Space Grotesk for headings, Inter for body text -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= BACKGROUND DECOR (grid + gradient blobs + particles) ================= -->
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="blob blob-violet"></div>
+    <div class="blob blob-pink"></div>
+    <div class="blob blob-cyan"></div>
+    <div class="blob blob-amber"></div>
+    <div class="particles" id="particles"></div>
+  </div>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="site-header" id="header">
+    <div class="nav-wrap">
+
+      <!-- LOGO + NAME -->
+      <a href="#home" class="brand">
+        <span class="logo">APM</span>
+        <span class="brand-name">Ashena Parveen M</span>
+      </a>
+
+      <!-- NAV LINKS -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active-link" data-nav>Home</a>
+        <a href="#about" class="nav-link" data-nav>About</a>
+        <a href="#skills" class="nav-link" data-nav>Skills</a>
+        <a href="#education" class="nav-link" data-nav>Education</a>
+        <a href="#awards" class="nav-link" data-nav>Awards</a>
+        <a href="#contact" class="nav-link" data-nav>Contact</a>
+      </nav>
+
+      <!-- MOBILE MENU TOGGLE -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="home">
+    <div class="hero-grid">
+
+      <!-- LEFT: text content -->
+      <div class="hero-text reveal">
+        <p class="eyebrow">✨ Welcome to my portfolio</p>
+
+        <h1 class="hero-title">
+          <span class="fixed-text">I AM</span>
+          <span class="typed-wrap"><span id="typed-role" class="typed-role"></span><span class="cursor">|</span></span>
+        </h1>
+
+        <p class="hero-desc">
+          Hi, I'm <strong>Ashena Parveen M</strong>, a passionate 2nd-year B.Sc. Computer Science
+          student interested in technology, programming and creative digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#skills" class="btn btn-primary">🚀 Explore My Skills</a>
+          <a href="#contact" class="btn btn-outline">💌 Contact Me</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: profile photo + floating tech icons -->
+      <div class="hero-visual reveal">
+        <div class="profile-orbit" aria-hidden="true">
+          <span class="orbit-icon icon-1">💻</span>
+          <span class="orbit-icon icon-2">🐍</span>
+          <span class="orbit-icon icon-3">🎨</span>
+          <span class="orbit-icon icon-4">☕</span>
+          <span class="orbit-icon icon-5">🧩</span>
+          <span class="orbit-icon icon-6">🌐</span>
+        </div>
+
+        <div class="glow-circle circle-1" aria-hidden="true"></div>
+        <div class="glow-circle circle-2" aria-hidden="true"></div>
+
+        <!-- PROFILE IMAGE
+             To use your own photo: replace assets/profile.jpg with any image
+             of the same name — no code changes needed. -->
+        <div class="profile-frame">
+          <div class="profile-ring"></div>
+          <img src="assets/profile.jpg" alt="Ashena Parveen M" class="profile-img" />
+        </div>
+
+        <span class="profile-label">Computer Science Student</span>
+      </div>
+
+    </div>
+
+    <!-- scroll cue -->
+    <div class="scroll-cue" aria-hidden="true">
+      <span></span>
+      <p>scroll</p>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section class="section about" id="about">
+    <div class="section-head reveal">
+      <p class="section-tag">01 · Get to know me</p>
+      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+    </div>
+
+    <div class="about-content reveal">
+      <p class="about-intro">
+        I'm a 2nd-year B.Sc. Computer Science student passionate about learning technology,
+        improving my programming skills and exploring creative digital experiences.
+      </p>
+
+      <!-- EDIT TIP: duplicate an .info-card to add more info chips -->
+      <div class="info-grid">
+        <div class="info-card">
+          <span class="info-icon">🎓</span>
+          <p>B.Sc. Computer Science</p>
+        </div>
+        <div class="info-card">
+          <span class="info-icon">📘</span>
+          <p>2nd Year</p>
+        </div>
+        <div class="info-card">
+          <span class="info-icon">💻</span>
+          <p>Technology Enthusiast</p>
+        </div>
+        <div class="info-card">
+          <span class="info-icon">🎨</span>
+          <p>Creative Learner</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS SECTION ================= -->
+  <section class="section skills" id="skills">
+    <div class="section-head reveal">
+      <p class="section-tag">02 · What I work with</p>
+      <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      <p class="section-sub">Hover over a card to see it come alive ✨</p>
+    </div>
+
+    <!-- EDIT TIP: duplicate a .skill-card block and change icon / name / percentage to add more skills -->
+    <div class="skills-grid reveal">
+
+      <div class="skill-card" style="--accent:#ff5d8f;">
+        <div class="skill-icon">🌐</div>
+        <h3>HTML</h3>
+        <div class="progress-bar"><div class="progress-fill" data-percent="85"></div></div>
+        <span class="progress-label">85%</span>
+      </div>
+
+      <div class="skill-card" style="--accent:#3a86ff;">
+        <div class="skill-icon">🎨</div>
+        <h3>CSS</h3>
+        <div class="progress-bar"><div class="progress-fill" data-percent="80"></div></div>
+        <span class="progress-label">80%</span>
+      </div>
+
+      <div class="skill-card" style="--accent:#f7df1e;">
+        <div class="skill-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <div class="progress-bar"><div class="progress-fill" data-percent="68"></div></div>
+        <span class="progress-label">68%</span>
+      </div>
+
+      <div class="skill-card" style="--accent:#ffbe0b;">
+        <div class="skill-icon">🐍</div>
+        <h3>Python</h3>
+        <div class="progress-bar"><div class="progress-fill" data-percent="75"></div></div>
+        <span class="progress-label">75%</span>
+      </div>
+
+      <div class="skill-card" style="--accent:#8338ec;">
+        <div class="skill-icon">☕</div>
+        <h3>Java</h3>
+        <div class="progress-bar"><div class="progress-fill" data-percent="65"></div></div>
+        <span class="progress-label">65%</span>
+      </div>
+
+      <div class="skill-card" style="--accent:#ff006e;">
+        <div class="skill-icon">🖌️</div>
+        <h3>Figma</h3>
+        <div class="progress-bar"><div class="progress-fill" data-percent="70"></div></div>
+        <span class="progress-label">70%</span>
+      </div>
+
+      <div class="skill-card" style="--accent:#06d6a0;">
+        <div class="skill-icon">🧑‍💻</div>
+        <h3>Web Development</h3>
+        <div class="progress-bar"><div class="progress-fill" data-percent="72"></div></div>
+        <span class="progress-label">72%</span>
+      </div>
+
+      <div class="skill-card" style="--accent:#fb5607;">
+        <div class="skill-icon">🧩</div>
+        <h3>Problem Solving</h3>
+        <div class="progress-bar"><div class="progress-fill" data-percent="88"></div></div>
+        <span class="progress-label">88%</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION SECTION ================= -->
+  <section class="section education" id="education">
+    <div class="section-head reveal">
+      <p class="section-tag">03 · My learning path</p>
+      <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+    </div>
+
+    <!-- EDIT TIP: copy a .timeline-item to add more education entries in future -->
+    <div class="timeline reveal">
+      <div class="timeline-line"></div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <span class="timeline-year">Currently Pursuing · Year 2</span>
+          <h3>B.Sc. Computer Science</h3>
+          <p>Currently pursuing undergraduate studies, building a strong foundation in
+            programming, logic, data structures and modern web technologies.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <span class="timeline-year">Year 1 · Completed</span>
+          <h3>Foundations of Computer Science</h3>
+          <p>Learned the basics of programming, computer fundamentals and problem-solving
+            techniques that set the stage for deeper learning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AWARDS / ACHIEVEMENTS SECTION ================= -->
+  <section class="section awards" id="awards">
+    <div class="section-head reveal">
+      <p class="section-tag">04 · Proud moments</p>
+      <h2 class="section-title">Awards & <span class="gradient-text">Achievements</span></h2>
+      <p class="section-sub">Add more achievement cards anytime — just copy one block below 🏆</p>
+    </div>
+
+    <!-- EDIT TIP: duplicate an .award-card to add new achievements -->
+    <div class="awards-grid reveal">
+      <div class="award-card">
+        <div class="award-icon">🏆</div>
+        <h3>Achievement Title</h3>
+        <p>Short description of the achievement goes here. Replace with your own details.</p>
+      </div>
+
+      <div class="award-card">
+        <div class="award-icon">🎓</div>
+        <h3>Academic Recognition</h3>
+        <p>Short description of the achievement goes here. Replace with your own details.</p>
+      </div>
+
+      <div class="award-card">
+        <div class="award-icon">💡</div>
+        <h3>Project / Event Highlight</h3>
+        <p>Short description of the achievement goes here. Replace with your own details.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section class="section contact" id="contact">
+    <div class="section-head reveal">
+      <p class="section-tag">05 · Let's connect</p>
+      <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+      <p class="section-sub">I'm always happy to connect, collaborate or just talk tech.</p>
+    </div>
+
+    <div class="contact-grid reveal">
+
+      <!-- Contact links -->
+      <div class="contact-links-card glass">
+        <h3>Reach me at</h3>
+        <a href="mailto:youremail@example.com" class="contact-pill">📧 youremail@example.com</a>
+        <a href="#" class="contact-pill">💼 LinkedIn</a>
+        <a href="#" class="contact-pill">🐙 GitHub</a>
+      </div>
+
+      <!-- Contact form (frontend only) -->
+      <form class="contact-form glass" id="contactForm">
+        <h3>Send a message</h3>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn btn-primary form-submit">Send Message ✉️</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <p>© 2026 <span class="gradient-text">Ashena Parveen M</span>. All Rights Reserved.</p>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
